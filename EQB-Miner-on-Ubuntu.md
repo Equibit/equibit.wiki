@@ -2,6 +2,8 @@
 
 ## Ubuntu from source
 
+To run natively on Ubuntu you will have to build from source. If you're comfortable with git and build tools you should be good to go.
+
 * Install pre-requisite tools
   * `sudo apt-get install build-essential libtool autotools-dev automake pkg-config bsdmainutils python3`
 * Install required libraries

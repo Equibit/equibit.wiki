@@ -2,7 +2,7 @@
 
 ## Windows binaries
 
-* Download and unpack [equibit-node-win64.zip](https://www.dropbox.com/s/gvhz2ph2xga7tzj/equibit-node-win64.zip?dl=0) to your local drive
+* Download and unpack the [Windows binaries](https://github.com/Equibit/equibit/releases/download/v0.02.25/Equibit.Node.Windows.binaries.zip) to your local drive
 * Optionally customize `data\equibit.conf` (see [Configuration](https://github.com/Equibit/equibit/wiki/EQB-Node-Configuration) for more details)
 * Run `start-node.bat` to launch the Equibit node
 

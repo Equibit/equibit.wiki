@@ -8,7 +8,46 @@ Note. These pre-compiled binaries are often flagged as a threat by anti-virus so
 
 ## Windows from source
 
-_To be documented_ 
+* Install MinGW including these packages
+  * mingw-developer-toolkit
+  * mingw32-base
+  * mingw-gcc-g++
+  * msys-base
+  * mingw32-pthreads-w32 (dev)
+  * mingw32-libpdcurses (dev)
+  * mingw32-pdcurses (bin)
+  * msys-libopenssl (dev)
+* Download [YASM](http://yasm.tortall.net/Download.html) and copy the `yasm.exe` to `C:\MinGW\bin`
+* Download [uthash](http://troydhanson.github.io/uthash/) and copy the contents of `uthash-master/src` into `C:\MinGW\include`
+* Install pkg-config
+* Download, compile and install [curl](https://curl.haxx.se/) from source
+* Download, compile and install [libjansson](http://www.digip.org/jansson/releases/)
+* Run `git clone https://github.com/Equibit/bfgminer.git`
+* cd to `bfgminer`
+* Run `./autogen.sh`
+* Configure the project
+  * If you want CPU-only mining, run: `sh reconfigure-cpu.sh`
+  * If you want GPU-only mining, run: `sh reconfigure-gpu.sh`
+  * If you want both CPU and GPU mining, run: `sh reconfigure-combo.sh`
+* Run `make`
+
+The following files are required to run the Equibit miner and should be copied from the bfgminer repository and `C:\MinGW\bin`:
+```
+bfgminer.exe
+keccak.cl
+libbase58-0.dll
+libblkmaker-0.1-8.dll
+libblkmaker_jansson-0.1-8.dll
+libcrypto-1_1.dll
+libcurl.dll
+libgcc_s_dw2-1.dll
+libjansson-4.dll
+libpdcursesw.dll
+libssl-1_1.dll
+pthreadGC-3.dll
+```
+
+For additional assistance, refer to [windows-build.txt](https://github.com/Equibit/bfgminer-eqb/blob/master/windows-build.txt) or the latest windows-build.txt file in the bfgminer repository.
 
 # Mining
 

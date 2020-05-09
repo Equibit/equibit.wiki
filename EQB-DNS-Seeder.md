@@ -22,11 +22,21 @@ Create an A record in the DNS entries for this hostname with the address of the 
 
 On the machine or container, run dnsseed as follows:
 
-`./dnsseed -h dnsseed.myequibit.org -n 1.2.3.4 -m noreply@myequibit.org`
+`$ ./dnsseed -h dnsseed.myequibit.org -n 1.2.3.4 -m noreply@myequibit.org`
 
 * -h: The DNS name that the DNS server will respond to. Should match the hostname set up to point to the seeder.   
 * -n: The IP address of the DNS server
 * -m: The email address that the seeder will use to report SOA records.
+
+## Running as non-root
+
+Typically, you'll need root privileges to listen to port 53 (name service).
+
+One solution is using an iptables rule (Linux only) to redirect it to a non-privileged port:
+
+`$ iptables -t nat -A PREROUTING -p udp --dport 53 -j REDIRECT --to-port 5353`
+
+If properly configured, this will allow you to run dnsseed in userspace, using the -p 5353 option.
 
 ## Disabling existing DNS servers
 

@@ -1,5 +1,6 @@
-# Ubuntu
+# Installation
 
+## Ubuntu from source
 To run natively on Ubuntu you will have to build from source. If you're comfortable with git and build tools you should be good to go.
 
 * Install pre-requisite tools
@@ -15,7 +16,7 @@ To run natively on Ubuntu you will have to build from source. If you're comforta
 * Run `make`
 * Optionally run `make install` to copy the binaries into OS directories.
 
-# Ubuntu service
+## Ubuntu service
 
 Most likely you will want to automatically start the node when the machine boots. The Ubuntu systemctl service can be used to easily provide this capability. A sample service file and start script has been created in the repository.
 
@@ -30,7 +31,7 @@ Most likely you will want to automatically start the node when the machine boots
 
 **Note. It is not recommended to run the Equibit node as root. Create a new user to run the service or run under an existing user.**
 
-# Configure Options
+## Configure Options
 
 `./configure` can be provided with different parameters to control the resulting build.
 

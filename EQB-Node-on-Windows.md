@@ -3,7 +3,7 @@
 ## Windows binaries
 
 * Download and unpack [equibit-node-win64.zip](https://www.dropbox.com/s/gvhz2ph2xga7tzj/equibit-node-win64.zip?dl=0) to your local drive
-* Optionally customize `data\equibit.conf` (doc TBD)
+* Optionally customize `data\equibit.conf` (see [Configuration](https://github.com/Equibit/equibit/wiki/EQB-Node-Configuration) for more details)
 * Run `start-node.bat` to launch the Equibit node
 
 When running the batch files under Windows 10, Windows Defender will likely popup a warning for an "unrecognized app". Click the "More info" followed by "Run anyway".

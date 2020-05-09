@@ -2,7 +2,7 @@
 
 ## Windows binaries
 
-* Download and unpack [equibit-miner.7z](https://www.dropbox.com/s/8gmti149l9h0nbp/equibit-miner.7z?dl=0) to your local drive
+* Download and unpack the [Windows binaries](https://github.com/Equibit/equibit/releases/download/v0.02.25/Equibit.Miner.Windows.binaries.7z) to your local drive
 
 Note. These pre-compiled binaries are often flagged as a threat by anti-virus software because bfgminer (on which the Equibit miner is based) is often used by Trojans to perform Bitcoin mining on compromised machines. The anti-virus software flags the bfgminer code instead of the actual Trojan.
 
